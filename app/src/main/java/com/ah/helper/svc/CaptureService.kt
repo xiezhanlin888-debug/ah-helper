@@ -35,7 +35,8 @@ class CaptureService : Service() {
 
         thread = HandlerThread("cap").also { it.start() }
         val dm = getSystemService(MEDIA_PROJECTION_SERVICE) as MediaProjectionManager
-        projection = dm.getMediaProjection(data.resultCode, data)
+        val code = intent.getIntExtra("code", android.app.Activity.RESULT_OK)
+        projection = dm.getMediaProjection(code, data)
 
         val m = resources.displayMetrics
         val w = m.widthPixels / 2

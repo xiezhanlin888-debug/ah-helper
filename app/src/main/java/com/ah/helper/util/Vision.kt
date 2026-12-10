@@ -41,8 +41,8 @@ object Vision {
     private fun analyze(frame: Bitmap) {
         if (!busy.compareAndSet(false, true)) return
         try {
-            val pz = Profile.player()
-            val bz = Profile.banker()
+            val pz = Profile.player() ?: return
+            val bz = Profile.banker() ?: return
 
             if (LocalModel.ready) {
                 val p = readZone(frame, pz)

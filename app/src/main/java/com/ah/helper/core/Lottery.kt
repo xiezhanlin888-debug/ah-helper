@@ -8,7 +8,7 @@ package com.ah.helper.core
  */
 object Lottery {
 
-    enum class Kind(val name: String, val min: Int, val max: Int, val pick: Int) {
+    enum class Kind(val label: String, val min: Int, val max: Int, val pick: Int) {
         P3("3D/排列三", 0, 9, 3),
         P5("5D/排列五", 0, 9, 5),
         PK10("PK10", 1, 10, 10),

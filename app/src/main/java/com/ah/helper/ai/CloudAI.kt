@@ -20,7 +20,7 @@ object CloudAI {
     private val client = OkHttpClient.Builder().build()
     private val json = "application/json".toMediaType()
 
-    private const val PROMPT = """
+    private val PROMPT = """
 你是牌桌画面解析器。看这张百家乐/棋牌截图，只输出 JSON，不要任何解释：
 {"game":"baccarat|card|none","player":["S10","H8"],"banker":["D9","C7"],
  "stage":"betting|dealing|result","balance":0,"bet":"player|banker|tie|null",

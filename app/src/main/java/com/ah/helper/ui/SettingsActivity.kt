@@ -83,7 +83,7 @@ class SettingsActivity : AppCompatActivity() {
                 Prefs.playerZone = playerZone.text.toString().trim()
                 Prefs.bankerZone = bankerZone.text.toString().trim()
                 Prefs.save()
-                if (Prefs.modelUrl.isNotBlank()) LocalModel.download(this, Prefs.modelUrl, Prefs.modelSha256) {}
+                if (Prefs.modelUrl.isNotBlank()) LocalModel.download(this@SettingsActivity, Prefs.modelUrl, Prefs.modelSha256) {}
                 finish()
             }
         })

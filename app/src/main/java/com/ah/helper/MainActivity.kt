@@ -19,7 +19,9 @@ class MainActivity : AppCompatActivity() {
 
     private val capture = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { r ->
         if (r.resultCode == RESULT_OK && r.data != null) {
-            val i = Intent(this, CaptureService::class.java).putExtra("data", r.data)
+            val i = Intent(this, CaptureService::class.java)
+                .putExtra("data", r.data)
+                .putExtra("code", r.resultCode)
             ContextCompat.startForegroundService(this, i)
             ContextCompat.startForegroundService(this, Intent(this, FloatService::class.java))
         }

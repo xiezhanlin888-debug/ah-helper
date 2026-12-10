@@ -30,9 +30,19 @@ object Shoe {
     fun record(win: Char, bestEv: Double) {
         hands++
         when (win) {
-            'P' -> p++; if (side == 'P') run++ else { run = 1; side = 'P' }
-            'B' -> b++; if (side == 'B') run++ else { run = 1; side = 'B' }
-            else -> { t++; run = 0; side = 'T' }
+            'P' -> {
+                p += 1
+                if (side == 'P') run += 1 else { run = 1; side = 'P' }
+            }
+            'B' -> {
+                b += 1
+                if (side == 'B') run += 1 else { run = 1; side = 'B' }
+            }
+            else -> {
+                t += 1
+                run = 0
+                side = 'T'
+            }
         }
         if (win == 'P') maxP = maxOf(maxP, run)
         if (win == 'B') maxB = maxOf(maxB, run)
