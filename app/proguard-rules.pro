@@ -1,0 +1,3 @@
+-keep class com.ah.helper.** { *; }
+-keep class org.tensorflow.lite.** { *; }
+-dontwarn org.tensorflow.**

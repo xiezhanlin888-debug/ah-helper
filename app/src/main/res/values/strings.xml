@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AH 牌桌助手</string>
+    <string name="settings">设置</string>
+    <string name="perm_overlay">1. 悬浮窗权限</string>
+    <string name="perm_a11y">2. 无障碍服务</string>
+    <string name="perm_capture">3. 屏幕捕获</string>
+    <string name="start">开始运行</string>
+</resources>
